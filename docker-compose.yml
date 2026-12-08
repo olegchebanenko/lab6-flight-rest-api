@@ -1,0 +1,11 @@
+
+services:
+  flight-api:
+    container_name: flight-api-compose
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: flight-api:1.0
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
